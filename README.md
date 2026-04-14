@@ -94,8 +94,8 @@ dotnet run
 请求体：
 ```json
 {
-  "expressNo": "SF1234567890",
-  "phoneNumber": "13800138000"
+  "expressNo": "SF12345678901",
+  "phoneNumber": "1234"
 }
 ```
 
@@ -125,10 +125,16 @@ dotnet run
 
 请求体：
 ```json
-{
-  "expressNos": ["SF1234567890", "ZTO9876543210"],
-  "phoneNumber": "13800138000"
-}
+[
+    {
+      "expressNo": "SF12345678901",
+      "phoneNumber": "1234"
+    },
+    {
+      "expressNo": "SF12345678902",
+      "phoneNumber": "2345"
+    },
+]
 ```
 
 ## 配置说明
