@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ExpressTrack.App/ExpressTrack.App.csproj" />
+  <Project Path="ExpressTrack/ExpressTrack.csproj" />
+</Solution>
